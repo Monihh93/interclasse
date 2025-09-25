@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogos Interclasse EEJAM 2025 - Início</title>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root {
+      --azul-principal: #0077cc;
+      --verde-principal: #2ecc71;
+      --laranja: #f39c12;
+      --fundo: #f9f9f9;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #333;
+      position: relative;
+      background-color: var(--fundo);
+    }
+
+    .bg-logo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background-image: url('logo.png');
+      background-size: 70%;
+      background-position: center;
+      background-repeat: no-repeat;
+      opacity: 0.2;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    header {
+      background: linear-gradient(to right, #00aaff, #00cc88);
+      color: white;
+      text-align: center;
+      padding: 30px 20px 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header img {
+      width: 180px;
+      margin-bottom: 10px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+    }
+
+    header p {
+      font-style: italic;
+      font-size: 1.2em;
+      color: #fff8dc;
+    }
+
+    .contador {
+      background-color: #fff;
+      padding: 20px;
+      margin: 30px auto;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+      font-size: 1.2em;
+      color: var(--azul-principal);
+      font-weight: bold;
+      position: relative;
+      z-index: 1;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+      border-bottom: 1px solid #ddd;
+      position: relative;
+      z-index: 1;
+    }
+
+    h2 {
+      color: var(--azul-principal);
+      border-left: 6px solid var(--laranja);
+      padding-left: 10px;
+      margin-bottom: 20px;
+    }
+
+    .highlight img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border: 1px solid #ccc;
+    }
+
+    th {
+      background-color: var(--azul-principal);
+      color: white;
+    }
+
+    .gallery img {
+      width: 30%;
+      margin: 1%;
+      border-radius: 8px;
+    }
+
+    .team-card {
+      border: 1px solid #ccc;
+      border-left: 8px solid var(--verde-principal);
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+    .team-card h3 {
+      margin-top: 0;
+      color: var(--azul-principal);
+    }
+
+    .news-box {
+      border-left: 5px solid #cc0000;
+      padding: 15px;
+      margin-bottom: 15px;
+    }
+
+   
+
+    .social-icons {
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      color: white;
+      margin: 0 10px;
+      font-size: 1.5em;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #f39c12;
+    }
+
+    @media (max-width: 768px) {
+      .gallery img {
+        width: 48%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery img {
+        width: 98%;
+      }
+    }
+
+    .banner {
+      background-image: url('https://encurtador.com.br/zcJdZ');
+      background-size: cover;
+      background-position: center;
+
+    }
+    .ano{
+      color: #0077cc;
+    }
+
+
+    .corh1{
+
+      color: orange;
+      font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+
+.footer-container {
+  display: flex;
+  justify-content: space-warp center;
+  align-items: center;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+  background-color:#003366;
+; 
+}
+
+.footer-logo img {
+  height: 70px;
+}
+
+.footer-info {
+  text-align: center;
+  flex: 1;
+  color: white;
+}
+
+.footer-social a {
+  margin-left: 10px;
+  color: #ffffff;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: #007bff;
+}
+
+.navbar {
+  background: #003366;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.navbar ul li {
+  position: relative;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 10px;
+  display: block;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a:focus {
+  color: orange;
+  border-bottom: 3px solid orange;
+}
+
+.navbar ul li a.active {
+  color: orange;
+  border-bottom: 3px solid orange;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 0;
+    background: linear-gradient(180deg, #0077cc, #00cc88);
+  }
+
+  .navbar ul li a {
+    padding: 12px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .navbar ul li:last-child a {
+    border-bottom: none;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <ul>
+   <li><a href="index.html" class="active">Início</a></li>
+   <li><a href="placar.html" class="active">Placar</a></li>
+   <li><a href="turmas.html" class="active">Turmas</a></li>
+   <li><a href="galeria.html" class="active">Galeria</a></li>
+   <li><a href="noticias.html" class="active">Notícias</a></li>
+  </ul>
+</nav>
+
+  <div class="bg-logo"></div>
+
+  <header class="banner">
+    <img src="logo.png" alt="Logo Jogos Interclasse EEJAM 2025">
+    <h1 class="corh1">Jogos Interclasse EEJAM</h1>
+    <h1 class="ano">2025</h1>
+    <p>Do Saber à Ação</p>
+  </header>
+   <section class="scoreboard">
+    <h2>Placar e Classificação</h2>
+    <p><strong>Atualização ao vivo!</strong> Veja quem está na frente nas competições.</p>
+    <div class="table-container">
+      <table>
+        <tr><th>Turma</th><th>Pontos</th></tr>
+        <tr><td>1ºA</td><td>25 pts</td></tr>
+        <tr><td>2ºA</td><td>20 pts</td></tr>
+        <tr><td>3ºA</td><td>15 pts</td></tr>
+      </table>
+    </div>
+  </section>
+  <footer class="logope">
+  <div class="footer-container">
+    
+    <div class="footer-logo">
+      <img src="logoEEJAM.png" alt="Logo Jogos Interclasse EEJAM 2025" width="80px">
+    </div>
+    
+    <div class="footer-info">
+      <p>&copy; 2025 - EEJAM - Jogos Interclasse | Desenvolvido por Monihh - 2°EMTI</p>
+    </div>
+    
+  </div>
+</footer>
+</body>
+</html>
